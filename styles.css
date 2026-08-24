@@ -1,17 +1,18 @@
 :root{
-  --bg: oklch(0.13 0.014 258);
-  --bg-soft: oklch(0.155 0.016 258);
-  --bg-elevated: oklch(0.19 0.02 258);
-  --bg-card: oklch(0.205 0.02 258);
+  --bg: oklch(0.095 0.015 260);
+  --bg-soft: oklch(0.115 0.016 260);
+  --bg-elevated: oklch(0.15 0.02 260);
+  --bg-card: oklch(0.17 0.02 260);
   --border: oklch(1 0 0 / 0.07);
   --border-strong: oklch(1 0 0 / 0.14);
   --text: oklch(0.97 0.006 258);
   --text-muted: oklch(0.72 0.02 258);
   --text-faint: oklch(0.5 0.018 258);
-  --gold: oklch(0.8 0.145 83);
-  --teal: oklch(0.72 0.12 195);
-  --gold-soft: oklch(0.8 0.145 83 / 0.15);
-  --teal-soft: oklch(0.72 0.12 195 / 0.13);
+  --gold: oklch(0.8 0.13 97);
+  --gold-dark: oklch(0.6 0.1 92);
+  --teal: oklch(0.74 0.135 190);
+  --gold-soft: oklch(0.8 0.13 97 / 0.15);
+  --teal-soft: oklch(0.74 0.135 190 / 0.13);
 }
 *{box-sizing:border-box;}
 body{
@@ -56,7 +57,7 @@ button{ font-family:inherit; cursor:pointer; }
 .card:hover{
   transform:translateY(-5px);
   border-color:var(--border-strong);
-  box-shadow: 0 20px 44px -18px oklch(0.72 0.12 195 / 0.22);
+  box-shadow: 0 20px 44px -18px oklch(0.74 0.135 190 / 0.22);
 }
 
 .btn{
@@ -69,9 +70,9 @@ button{ font-family:inherit; cursor:pointer; }
 .btn-primary{
   background:var(--teal);
   color: oklch(0.12 0.02 258);
-  box-shadow: 0 10px 26px -8px oklch(0.72 0.12 195 / 0.55);
+  box-shadow: 0 10px 26px -8px oklch(0.74 0.135 190 / 0.55);
 }
-.btn-primary:hover{ transform:translateY(-2px); box-shadow: 0 16px 34px -8px oklch(0.72 0.12 195 / 0.7); }
+.btn-primary:hover{ transform:translateY(-2px); box-shadow: 0 16px 34px -8px oklch(0.74 0.135 190 / 0.7); }
 .btn-secondary{
   background:oklch(1 0 0 / 0.04);
   border-color:var(--border-strong);
